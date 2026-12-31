@@ -1,0 +1,3 @@
+"block_length","valid_iterations","estimate_kwh","ci_lower","ci_upper","includes_zero"
+2,9998,0.199777947420924,-1.41348542931393,1.4684867348301,TRUE
+3,9993,0.199777947420924,-1.83819829119771,1.63915816632241,TRUE

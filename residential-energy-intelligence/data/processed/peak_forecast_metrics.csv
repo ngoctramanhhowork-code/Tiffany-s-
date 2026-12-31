@@ -1,0 +1,5 @@
+model,eligible_days,peak_magnitude_MAE_kwh,peak_magnitude_bias_kwh,peak_timing_MAE_hours
+Daily seasonal naive + fallback,4,0.8423905555555553,-0.15650152777777748,2.25
+Weekly seasonal naive + fallback,4,0.9476804861111106,-0.6297482638888905,5.25
+Historical hour median,4,0.8491683333333331,-0.8011894444444447,1.75
+Ridge regression,4,1.1405552772317602,-1.1280895304106364,1.75
